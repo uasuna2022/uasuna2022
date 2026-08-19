@@ -43,6 +43,7 @@ I have a huge passion for learning new things. Outside of programming, I am an a
 * **Instagram:** [@m_a_k_s_i_m_g](https://www.instagram.com/m_a_k_s_i_m_g/)
 * **Phone:** +48 572 092 172
 
+<!--
 ---
 
 <h2 align="center">📊 GitHub Statistics</h2>
@@ -60,7 +61,6 @@ I have a huge passion for learning new things. Outside of programming, I am an a
 
 ---
 
-<!--
 **uasuna2022/uasuna2022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -74,3 +74,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
