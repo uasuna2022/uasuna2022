@@ -43,47 +43,12 @@ I have a huge passion for learning new things. Outside of programming, I am an a
 * **Instagram:** [@m_a_k_s_i_m_g](https://www.instagram.com/m_a_k_s_i_m_g/)
 * **Phone:** +48 572 092 172
 
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<div align="center">
-  <img src="https://github-readme-stats-j2kdhp6st-maksim25.vercel.app/api?username=uasuna2022&show_icons=true&theme=radical" height="165" alt="Maksim's GitHub Stats" />
-  <img src="https://github-readme-stats-j2lkdhp6st-maksim25.vercel.app/api/top-langs/?username=uasuna2022&layout=compact&theme=radical" height="165" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=uasuna2022&theme=radical" alt="GitHub Streak" />
-</div>
-<!--
 ---
 
-<h2 align="center">📊 GitHub Statistics</h2>
+## 📊 GitHub Statistics
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=uasuna2022&show_icons=true&theme=radical" height="165" alt="Maksim's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=uasuna2022&layout=compact&theme=radical" height="165" alt="Top Languages" />
-</div>
+![Maksim's GitHub Stats](https://github-readme-stats-rho-khaki-21.vercel.app/api?username=uasuna2022&show_icons=true&theme=radical&v=5)
 
-<br/>
+![Top Languages](https://github-readme-stats-rho-khaki-21.vercel.app/api/top-langs/?username=uasuna2022&layout=compact&theme=radical&v=5)
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=uasuna2022&theme=radical" alt="GitHub Streak" />
-</div>
-
----
-
-**uasuna2022/uasuna2022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
+![GitHub Streak](https://streak-stats.demolab.com/?user=uasuna2022&theme=radical&v=5)
