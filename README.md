@@ -1,6 +1,6 @@
 # 👋 Hello, my friend! I'm Maksim Hamanchuk
 
-I am a 21-year-old **3rd-year student at Warsaw University of Technology (WUT)**, originally born in Grodno, Belarus. I am currently pursuing my major in **Computer Science at the Mathematics and Information Technologies Faculty**.
+I am a 21-year-old **4th-year student at Warsaw University of Technology (WUT)**, originally born in Grodno, Belarus. I am currently pursuing my major in **Computer Science at the Mathematics and Information Technologies Faculty**.
 
 ## My Technical Focus
 I am highly passionate about software engineering, specifically focusing on building full-stack applications using **C# with the .NET Framework**. When developing software, I prioritize creating applications that are:
@@ -26,6 +26,7 @@ I have a huge passion for learning new things. Outside of programming, I am an a
 ![MATLAB](https://img.shields.io/badge/MATLAB-e16737?style=for-the-badge&logo=matlab&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Rust](https://shields.io/badge/-Rust-3776AB?style=for-the-badge&logo=rust&logoColor=white)
 
 ### Frameworks
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
