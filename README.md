@@ -49,8 +49,6 @@ I have a huge passion for learning new things. Outside of programming, I am an a
 
 ## 📊 GitHub Statistics
 
-![Maksim's GitHub Stats](https://github-readme-stats-rho-khaki-21.vercel.app/api?username=uasuna2022&show_icons=true&theme=radical&v=5)
-
 ![Top Languages](https://github-readme-stats-rho-khaki-21.vercel.app/api/top-langs/?username=uasuna2022&layout=compact&theme=radical&v=5)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=uasuna2022&theme=radical&v=5)
